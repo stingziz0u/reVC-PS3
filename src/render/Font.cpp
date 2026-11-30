@@ -439,6 +439,10 @@ CFont::PS3SetLanguageFonts(int32 lang)
 	Sprite[1].Delete();
 	CTxdStore::RemoveTxd(slot);
 	CTxdStore::LoadTxd(slot, txd);
+	// RemoveTxd set its reference count to 0: CGame::ShutDown's
+	// CTxdStore::GameShutdown then took the slot away and CFont::Shutdown's
+	// FindTxdSlot("fonts") gave -1 (patch 98)
+	CTxdStore::AddRef(slot);
 	CTxdStore::PushCurrentTxd();
 	CTxdStore::SetCurrentTxd(slot);
 	Sprite[0].SetTexture("font2", "font2m");
