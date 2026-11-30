@@ -11,7 +11,7 @@ from your own PC copy. It is the sibling of
 [re3-PS3](https://github.com/stingziz0u/re3-PS3) (GTA III) and shares its
 PS3 layer.
 
-> **Status: 1.7.3 alpha.** Every mission script of the game, the odd jobs, the
+> **Status: 1.7.4 alpha.** Every mission script of the game, the odd jobs, the
 > collectibles, a flight over the whole map, saving/loading, vehicles and
 > garages have been run through the automatic test on real hardware without
 > crashes, and the game has been played to 100% on a real PS3. Expect bugs
@@ -40,6 +40,11 @@ PS3 layer.
 **No game data is included.** You need a legally purchased copy of GTA Vice
 City for PC. The PKG only has the program, its icon and two reVC files (the
 PlayStation button icons and the controller picture of the settings page).
+
+## What's new in 1.7.4
+
+- Leaving to the XMB with **Russian** (or Polish) no longer ends in an
+  error (the game lost track of the language's font).
 
 ## What's new in 1.7.3
 
@@ -197,7 +202,7 @@ the original):
 
 ## Installation
 
-1. Install `revc-ps3-1.7.3-alpha.pkg` on a PS3 with homebrew support (CFW or
+1. Install `revc-ps3-1.7.4-alpha.pkg` on a PS3 with homebrew support (CFW or
    HEN), e.g. copy it by FTP and install it with the package manager. It
    appears in the XMB as **reVC**.
 2. The PKG creates `/dev_hdd0/game/REVCPS300/USRDIR` with these empty
